@@ -83,7 +83,7 @@
             "templates/base.html.twig"
         ]
     },
-    "teris-dev/erecht24-bundle": {
+    "teris-dev/rechtstexte-bundle-for-erecht24": {
         "version": "dev-main"
     }
 }

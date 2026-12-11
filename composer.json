@@ -15,7 +15,7 @@
         "symfony/runtime": "8.2.*",
         "symfony/twig-bundle": "8.1.*",
         "symfony/yaml": "8.1.*",
-        "teris-dev/erecht24-bundle": "dev-main"
+        "teris-dev/rechtstexte-bundle-for-erecht24": "dev-main"
     },
     "config": {
         "allow-plugins": {
@@ -68,10 +68,5 @@
             "allow-contrib": false,
             "require": "8.1.*"
         }
-    },
-    "repositories": [{
-        "name": "erecht24",
-        "type": "vcs",
-        "url": "https://github.com/teris-dev/erecht24-bundle"
-    }]
+    }
 }

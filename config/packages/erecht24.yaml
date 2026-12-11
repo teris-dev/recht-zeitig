@@ -3,4 +3,4 @@ erecht24:
     client_id: '%env(ERECHT24_CLIENT_ID)%'
     client_secret: '%env(ERECHT24_CLIENT_SECRET)%'
     client_info:
-        plugin_name: 'teris-dev/erecht24-bundle (Demo recht-zeitig)'
+        plugin_name: 'teris-dev/rechtstexte-bundle-for-erecht24 (Demo recht-zeitig)'

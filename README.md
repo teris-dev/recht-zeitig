@@ -1,6 +1,6 @@
 # recht-zeitig
 
-Demo- und Testanwendung für [`teris-dev/erecht24-bundle`](https://github.com/teris-dev/erecht24-bundle):
+Demo- und Testanwendung für [`teris-dev/rechtstexte-bundle-for-erecht24`](https://github.com/teris-dev/rechtstexte-bundle-for-erecht24):
 Impressum und Datenschutzerklärung (DE/EN) kommen per Push & Pull aus dem eRecht24 Projekt-Manager.
 Single-Modus, ohne Datenbank.
 
@@ -60,7 +60,7 @@ und auf der Startseite den neuen Stand prüfen.
 ## Automatische Updates
 
 - **Bundle:** `.github/workflows/update-bundle.yml` prüft stündlich, ob es einen neuen Stand von
-  `teris-dev/erecht24-bundle` (main) gibt, aktualisiert `composer.lock`, führt `bin/smoke-test`
+  `teris-dev/rechtstexte-bundle-for-erecht24` (main) gibt, aktualisiert `composer.lock`, führt `bin/smoke-test`
   aus und pusht nur bei Erfolg auf `main`.
 - **Übrige Abhängigkeiten:** Dependabot (täglich), Patch/Minor werden nach grünem CI automatisch gemergt.
 - **Deploy:** sym (`AUTODEPLOY=1`) deployt jeden neuen Commit auf `main` stündlich um :17.

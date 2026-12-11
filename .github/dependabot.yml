@@ -11,7 +11,7 @@ updates:
       time: "04:00"
       timezone: Europe/Berlin
     ignore:
-      - dependency-name: teris-dev/erecht24-bundle
+      - dependency-name: teris-dev/rechtstexte-bundle-for-erecht24
     groups:
       composer-minor-patch:
         update-types: [minor, patch]

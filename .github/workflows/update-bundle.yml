@@ -1,4 +1,4 @@
-# Hält recht-zeitig auf dem neuesten Stand von teris-dev/erecht24-bundle (main):
+# Hält recht-zeitig auf dem neuesten Stand von teris-dev/rechtstexte-bundle-for-erecht24 (main):
 # stündlich composer.lock aktualisieren, Smoke-Test, bei Erfolg direkt auf main pushen.
 # sym deployt den Commit beim nächsten Autodeploy (stündlich :17, Health-Check mit Rollback).
 name: Bundle aktualisieren
@@ -29,9 +29,9 @@ jobs:
       # (z. B. eine neuere Composer-Version in der CI).
       - id: diff
         run: |
-          ref() { jq -r '.packages[] | select(.name == "teris-dev/erecht24-bundle") | .source.reference' composer.lock; }
+          ref() { jq -r '.packages[] | select(.name == "teris-dev/rechtstexte-bundle-for-erecht24") | .source.reference' composer.lock; }
           before=$(ref)
-          composer update teris-dev/erecht24-bundle --no-interaction --no-progress --prefer-dist
+          composer update teris-dev/rechtstexte-bundle-for-erecht24 --no-interaction --no-progress --prefer-dist
           after=$(ref)
           echo "Bundle: ${before:0:7} -> ${after:0:7}"
           if [ "$before" = "$after" ]; then
@@ -49,5 +49,5 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -am "Bundle teris-dev/erecht24-bundle auf ${{ steps.diff.outputs.ref }} aktualisiert"
+          git commit -am "Bundle teris-dev/rechtstexte-bundle-for-erecht24 auf ${{ steps.diff.outputs.ref }} aktualisiert"
           git push

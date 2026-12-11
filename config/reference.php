@@ -702,7 +702,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     },
  * }
  * @psalm-type Erecht24Config = array{
- *     plugin_key?: scalar|Param|null, // Default: "3jh4uhn8u69i97kj9timk466748996ikhkjhlk67plli08lhkijgh8z4363gr53v"
+ *     plugin_key?: scalar|Param|null, // Default: "eSg5biR9gV4bZQeMFZ4S3MHXwekjmLXWXL54vnhmNdSNXw5H5KnspvcYqfnbegLe"
  *     base_uri?: scalar|Param|null, // Default: "https://api.e-recht24.de/v2"
  *     api_key?: scalar|Param|null, // Single mode: API key of the eRecht24 project // Default: null
  *     client_id?: scalar|Param|null, // Single mode: output of erecht24:client:register // Default: null
@@ -714,7 +714,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     client_info?: array{ // Sent to eRecht24 when registering the push client
  *         cms?: scalar|Param|null, // Default: "Symfony"
  *         cms_version?: scalar|Param|null, // Default: "8.1.12"
- *         plugin_name?: scalar|Param|null, // Default: "teris-dev/erecht24-bundle"
+ *         plugin_name?: scalar|Param|null, // Default: "teris-dev/rechtstexte-bundle-for-erecht24"
  *         author_mail?: scalar|Param|null, // Default: ""
  *     },
  * }
